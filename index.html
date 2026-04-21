@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>phonebook</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+    <h1>Phone book contact</h1>
+
+    <div class="img position-relative">
+    <div class="txt position-absolute">
+
+       <p>Contacts</p>
+       <div class="input-group mb-3">
+  <input type="text" class="form-control" id="search" oninput="search()" placeholder="search" >
+  <button class="btn btn-sm btn-outline-secondary" type="button" id="button-addon2" onkeyup="search()">🔍</button>
+</div>
+  
+    <a href="add.html" target="_blank"  ><button type="button" class="btn btn-primary " >+</button></a>
+    <a href="edit.html" target="_blank" ><button type="button" class="btn btn-primary">✎</button></a>
+    <button type="button" class="btn btn-primary" onclick="deleteData(0)" >🗑️</button>
+    
+    <div id="contact">
+
+    </div>
+    
+</div>
+
+
+        
+        <img src="phn.png" alt="pic1">
+
+        
+    </div>
+ 
+</body>
+<script src="script.js"></script>
+</html>

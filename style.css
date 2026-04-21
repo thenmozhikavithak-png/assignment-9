@@ -1,0 +1,35 @@
+.img
+{
+    display: flex;
+    justify-content: center;
+    height:600px;
+    border-radius: 80%;
+     margin-top: 50px; 
+}
+h1{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px; 
+}
+.txt p
+{
+     margin-top: 40px;
+    font-weight: bold;
+}
+.btn
+{
+display: flex;
+    justify-content: center;
+    
+}
+span{
+    margin-bottom: 50px;
+}
+#contact
+{
+    height:5px;
+    padding:10px;
+width:200px;
+border: none;
+
+}
